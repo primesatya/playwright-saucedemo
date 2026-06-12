@@ -65,7 +65,7 @@ playwright-saucedemo/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/playwright-saucedemo.git
+git clone https://github.com/primesatya/playwright-saucedemo.git
 cd playwright-saucedemo
 
 # Install dependencies
